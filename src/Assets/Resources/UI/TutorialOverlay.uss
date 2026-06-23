@@ -1,0 +1,59 @@
+/* Tutorial overlay styles */
+.overlay-root {
+    position: absolute;
+    left: 0; top: 0;
+    right: 0; bottom: 0;
+    width: 100%; height: 100%;
+    z-index: 1000; /* sit above other UI */
+    pointer-events: auto;
+}
+
+/* dark masks */
+#mask-top, #mask-left, #mask-right, #mask-bottom {
+    position: absolute;
+    background-color: rgba(0,0,0,0.7);
+}
+
+/* focus frame (border) */
+#focus-frame {
+    position: absolute;
+    background-color: transparent;
+    border-width: 2px;
+    border-color: rgba(255, 136, 0, 1);
+    border-radius: 4px;
+    box-shadow: 0 0 0 4px rgba(255,136,0,0.06);
+    pointer-events: none; /* allow clicks to go to underlying element if desired */
+}
+
+/* tooltip */
+.tooltip {
+    position: absolute;
+    background-color: rgba(16, 18, 20, 0.95);
+    color: white;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: rgba(255,255,255,0.04);
+    max-width: 320px;
+    pointer-events: auto;
+}
+
+.tooltip-text {
+    white-space: normal;
+    font-size: 14px;
+}
+
+.tooltip-close {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    background-color: transparent;
+    color: rgba(255,255,255,0.8);
+    border-radius: 4px;
+    padding: 4px 6px;
+}
+
+/* hide overlay initially via code; keep class in case needed */
+.overlay-hidden {
+    display: none;
+}

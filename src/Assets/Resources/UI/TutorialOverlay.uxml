@@ -1,0 +1,36 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/PSXGame/Resources/UI/TutorialOverlay.uss?fileID=0&amp;guid=0&amp;type=3#TutorialOverlayStyles" />
+
+    <ui:VisualElement name="tutorial-overlay" class="overlay-root" focusable="false">
+        <!-- Single mask element used for full-screen darkening -->
+        <ui:VisualElement name="mask-solid" />
+
+        <!-- Focus frame (border around the highlighted area) -->
+        <ui:VisualElement name="focus-frame" />
+
+        <!-- Tooltip / description -->
+        <ui:VisualElement name="tooltip" class="tooltip">
+            <!-- Single icon container -->
+            <ui:VisualElement name="tooltip-icon-single" class="tooltip-icon-container" style="display: none; flex-direction: row; justify-content: center; margin-top: 8px; margin-bottom: 4px;">
+                <ui:VisualElement name="icon-single" class="tooltip-icon" style="width: 32px; height: 32px;" />
+            </ui:VisualElement>
+            
+            <!-- WASD icons container -->
+            <ui:VisualElement name="tooltip-icons-wasd" class="tooltip-icons-wasd" style="display: none; flex-direction: column; align-items: center; margin-top: 8px; margin-bottom: 4px;">
+                <ui:VisualElement style="flex-direction: row; justify-content: center;">
+                    <ui:VisualElement name="icon-w" class="tooltip-icon" style="width: 32px; height: 32px; margin: 2px;" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-direction: row; justify-content: center;">
+                    <ui:VisualElement name="icon-a" class="tooltip-icon" style="width: 32px; height: 32px; margin: 2px;" />
+                    <ui:VisualElement name="icon-s" class="tooltip-icon" style="width: 32px; height: 32px; margin: 2px;" />
+                    <ui:VisualElement name="icon-d" class="tooltip-icon" style="width: 32px; height: 32px; margin: 2px;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <ui:Label name="tooltip-text" class="tooltip-text" />
+        </ui:VisualElement>
+
+        <!-- Optional: close button -->
+        <ui:Button name="tooltip-close" class="tooltip-close">Close</ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

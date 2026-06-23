@@ -1,0 +1,212 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/EduGame/Resources/UI/MainUIStyles.uss?fileID=7433441132597879392&amp;guid=1fbe4126c1bb8c4469e372183369ed9e&amp;type=3#MainUIStyles"/>
+    <ui:VisualElement name="base">
+        <ui:VisualElement name="hotbar">
+            <ui:VisualElement name="hotslot-0" class="hotslot">
+                <ui:VisualElement name="slot-icon-0" class="slot-icon"/>
+                <ui:Label text="1" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="hotslot-1" class="hotslot">
+                <ui:VisualElement name="slot-icon-1" class="slot-icon"/>
+                <ui:Label text="2" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="hotslot-2" class="hotslot">
+                <ui:VisualElement name="slot-icon-2" class="slot-icon"/>
+                <ui:Label text="3" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="hotslot-3" class="hotslot">
+                <ui:VisualElement name="slot-icon-3" class="slot-icon"/>
+                <ui:Label text="4" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="hotslot-4" class="hotslot">
+                <ui:VisualElement name="slot-icon-4" class="slot-icon"/>
+                <ui:Label text="5" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="hotslot-phone" class="hotslot phone-slot">
+                <ui:VisualElement name="slot-icon-phone" class="slot-icon"/>
+                <ui:Label text="6" enable-rich-text="false" class="slot-number"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="grab-line-container">
+            <ui:VisualElement name="grab-line-seg-0" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-1" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-2" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-3" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-4" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-5" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-6" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-7" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-8" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-9" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-10" class="grab-line-segment"/>
+            <ui:VisualElement name="grab-line-seg-11" class="grab-line-segment"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="tasks">
+            <ui:VisualElement name="task-section-run" class="task-section">
+                <ui:Label text="RUN" class="task-section-header"/>
+                <ui:VisualElement class="task-section-content">
+                    <ui:VisualElement name="task-escape" class="task-entry">
+                        <ui:Label text="Escape" class="task-text"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="task-section-hide" class="task-section">
+                <ui:Label text="HIDE" class="task-section-header"/>
+                <ui:VisualElement class="task-section-content">
+                    <ui:VisualElement name="task-take_key" class="task-entry">
+                        <ui:Label text="Take Key" class="task-text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="task-lock_door" class="task-entry">
+                        <ui:Label text="Lock Door" class="task-text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="task-barricade_door" class="task-entry">
+                        <ui:Label text="Barricade Door" class="task-text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="task-find_weapon" class="task-entry">
+                        <ui:Label text="Find Something for Self-Defense" class="task-text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="task-mute_phone" class="task-entry">
+                        <ui:Label text="Mute Phone" class="task-text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="task-stay_quiet_and_survive" class="task-entry">
+                        <ui:Label text="Be Quiet and Survive" class="task-text"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="task-section-fight" class="task-section">
+                <ui:Label text="FIGHT" class="task-section-header"/>
+                <ui:VisualElement class="task-section-content">
+                    <ui:VisualElement name="task-neutralize_shooter" class="task-entry">
+                        <ui:Label text="Neutralize Shooter" class="task-text"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="main-menu-overlay" class="menu-overlay">
+            <ui:Label text="RUN. HIDE. FIGHT." name="gametitle" class="menu-title"/>
+            <ui:VisualElement name="main-menu-view" class="menu-buttons">
+                <ui:Button name="btn-play" text="Play" class="menu-btn"/>
+                <ui:Button name="btn-exit" text="Exit" class="menu-btn"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="difficulty-view" enabled="true" class="menu-buttons">
+                <ui:Button name="btn-easy" text="Easy" class="menu-btn"/>
+                <ui:Button name="btn-medium" text="Medium" class="menu-btn"/>
+                <ui:Button name="btn-hard" text="Hard" class="menu-btn"/>
+                <ui:Button name="btn-back" text="Back" class="menu-btn"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial-overlay" focusable="false" class="overlay-root">
+            <ui:VisualElement name="mask-solid"/>
+            <ui:VisualElement name="focus-frame"/>
+            <ui:VisualElement name="tooltip" class="tooltip">
+                <ui:VisualElement name="tooltip-icon-single" class="tooltip-icon-container">
+                    <ui:Label name="icon-single" text="E" class="tooltip-icon"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="tooltip-icons-wasd" class="tooltip-icons-wasd">
+                    <ui:VisualElement class="tooltip-icons-row">
+                        <ui:Label name="icon-w" text="W" class="tooltip-icon"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="tooltip-icons-row">
+                        <ui:Label name="icon-a" text="A" class="tooltip-icon"/>
+                        <ui:Label name="icon-s" text="S" class="tooltip-icon"/>
+                        <ui:Label name="icon-d" text="D" class="tooltip-icon"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="tooltip-text" text="" class="tooltip-text"/>
+            </ui:VisualElement>
+            <ui:Button name="tooltip-close" class="tooltip-close"/>
+            <ui:VisualElement name="offscreen-arrow" enabled="true" class="offscreen-arrow" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-4521532143779581420&amp;guid=105bc12531bfc5246b12ac6902d46a76&amp;type=3#arrow-right&quot;);"/>
+            <ui:VisualElement name="room-tracking-icon" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-0" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-1" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-2" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-3" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-4" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-5" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-6" class="tracking-icon"/>
+            <ui:VisualElement name="group-tracking-icon-7" class="tracking-icon"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="pause-overlay" class="pause-overlay">
+            <ui:Label text="PAUSED" class="pause-title"/>
+            <ui:VisualElement class="pause-buttons">
+                <ui:Button name="btn-resume" text="Resume" class="menu-btn"/>
+                <ui:Button name="btn-pause-restart" text="Restart" class="menu-btn"/>
+                <ui:Button name="btn-pause-main-menu" text="Main Menu" class="menu-btn"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="results-overlay" enabled="true" class="results-overlay">
+            <ui:VisualElement name="results-panel" class="results-panel">
+            <ui:Label name="results-title" text="RESULTS" class="results-title"/>
+            <ui:Label name="results-score" text="Score: 0" class="results-score"/>
+            <ui:VisualElement class="results-separator"/>
+            <ui:VisualElement class="results-stats">
+                <ui:Label name="results-hide-score" text="Protocol: HIDE" class="results-stat results-stat-good"/>
+                <ui:Label name="results-run-score" text="Verdict: Clean Hide" class="results-stat results-stat-good"/>
+                <ui:Label name="results-fight-score" text="Core defense setup: 0.0s" class="results-stat results-stat-good"/>
+                <ui:Label name="results-time" text="Time: 0s" class="results-stat"/>
+                <ui:Label name="results-detections" text="Detections: 0x" class="results-stat"/>
+                <ui:Label name="results-windows" text="Window exposure: None" class="results-stat results-stat-warn"/>
+                <ui:Label name="results-reaction" text="" class="results-stat results-stat-good"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="results-separator"/>
+            <ui:Label text="TASKS" class="results-section-header"/>
+            <ui:VisualElement name="results-tasks" class="results-tasks">
+                <ui:VisualElement name="results-task-take_key" class="results-task-row">
+                    <ui:Label name="results-task-take_key-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-take_key-name" text="Take Key" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-lock_door" class="results-task-row">
+                    <ui:Label name="results-task-lock_door-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-lock_door-name" text="Lock Door" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-barricade_door" class="results-task-row">
+                    <ui:Label name="results-task-barricade_door-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-barricade_door-name" text="Barricade Door" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-find_weapon" class="results-task-row">
+                    <ui:Label name="results-task-find_weapon-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-find_weapon-name" text="Find Something for Self-Defense" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-mute_phone" class="results-task-row">
+                    <ui:Label name="results-task-mute_phone-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-mute_phone-name" text="Mute Phone" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-stay_quiet_and_survive" class="results-task-row">
+                    <ui:Label name="results-task-stay_quiet_and_survive-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-stay_quiet_and_survive-name" text="Be Quiet and Survive" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-escape" class="results-task-row">
+                    <ui:Label name="results-task-escape-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-escape-name" text="Escape" class="results-task-name"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-task-neutralize_shooter" class="results-task-row">
+                    <ui:Label name="results-task-neutralize_shooter-status" text="Missed" class="results-task-status"/>
+                    <ui:Label name="results-task-neutralize_shooter-name" text="Neutralize Shooter" class="results-task-name"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="results-spacer"/>
+            <ui:VisualElement class="results-buttons">
+                <ui:Button name="btn-quiz" text="Quiz" class="menu-btn"/>
+                <ui:Button name="btn-retry" text="Retry" class="menu-btn"/>
+                <ui:Button name="btn-main-menu" text="Main Menu" class="menu-btn"/>
+            </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="quiz-overlay" class="quiz-overlay">
+            <ui:VisualElement name="quiz-panel" class="quiz-panel">
+                <ui:Label name="quiz-progress" text="1 / 7" class="quiz-progress"/>
+                <ui:Label name="quiz-question" text="Question?" class="quiz-question"/>
+                <ui:Button name="quiz-answer-0" text="" class="quiz-answer"/>
+                <ui:Button name="quiz-answer-1" text="" class="quiz-answer"/>
+                <ui:Button name="quiz-answer-2" text="" class="quiz-answer"/>
+                <ui:Button name="quiz-answer-3" text="" class="quiz-answer"/>
+                <ui:Label name="quiz-explanation" text="" class="quiz-explanation"/>
+                <ui:Button name="quiz-next" text="Next Question -" class="quiz-next"/>
+                <ui:VisualElement name="quiz-results" class="quiz-results">
+                    <ui:Label name="quiz-results-label" text="" class="quiz-results-label"/>
+                    <ui:Button name="quiz-close" text="Close" class="quiz-close"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
